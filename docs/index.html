@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#100e17">
+  <meta name="description" content="OhMyTokens affiche les quotas de vos outils IA dans un panneau Windows gratuit. Voyez ce qu’il reste et anticipez la saturation.">
+  <title>OhMyTokens | Gardez un œil sur vos quotas IA</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">
+    <span data-lang="fr">Aller au contenu</span>
+    <span data-lang="en" hidden>Skip to content</span>
+  </a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#main">
+        <img src="icon.png" alt="" width="34" height="34">
+        <span>OhMyTokens</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation">
+        <a href="#features">
+          <span data-lang="fr">Fonctionnalités</span>
+          <span data-lang="en" hidden>Features</span>
+        </a>
+        <a href="#plans">
+          <span data-lang="fr">Tarifs</span>
+          <span data-lang="en" hidden>Pricing</span>
+        </a>
+      </nav>
+      <div class="language" id="language" role="group" aria-label="Langue" hidden>
+        <button type="button" lang="fr" aria-label="Français" aria-pressed="true" data-select-language="fr">FR</button>
+        <button type="button" lang="en" aria-label="English" aria-pressed="false" data-select-language="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="platform">
+          <span class="windows-icon" aria-hidden="true"></span>
+          Windows x64
+        </div>
+        <h1 id="hero-title">
+          <span data-lang="fr">Gardez le fil.<br><em>Voyez venir la limite.</em></span>
+          <span data-lang="en" hidden>Stay in flow.<br><em>See the limit coming.</em></span>
+        </h1>
+        <p data-lang="fr">Retrouvez les quotas de vos outils IA dans un panneau près de l’horloge. Voyez ce qu’il vous reste et quand ça se renouvelle, sans quitter votre projet.</p>
+        <p data-lang="en" hidden>See your AI tool quotas in a panel by the Windows clock. Check what’s left and when it resets without leaving your project.</p>
+        <div class="hero-action">
+          <a class="button button-primary" href="https://github.com/masskrdjn/ohmytokens-downloads/releases/latest">
+            <span class="download-icon" aria-hidden="true"></span>
+            <span data-lang="fr">Télécharger pour Windows</span>
+            <span data-lang="en" hidden>Download for Windows</span>
+          </a>
+          <span class="hero-note" data-lang="fr">Suivi des quotas gratuit</span>
+          <span class="hero-note" data-lang="en" hidden>Free quota tracking</span>
+        </div>
+      </div>
+
+      <figure class="preview">
+        <div class="preview-stage">
+          <div class="terminal" aria-hidden="true">
+            <div class="terminal-top">
+              <span class="terminal-tab"><span class="terminal-glyph">›_</span> PowerShell</span>
+              <span class="terminal-tools">— &nbsp; □ &nbsp; ×</span>
+            </div>
+            <div class="terminal-body">
+              <div><span class="terminal-prompt">PS</span> C:\dev\workspace&gt; <span class="terminal-command">git status</span></div>
+              <div class="terminal-output">On branch main</div>
+              <div class="terminal-output">nothing to commit, working tree clean</div>
+              <div class="terminal-next"><span class="terminal-prompt">PS</span> C:\dev\workspace&gt; <span class="terminal-cursor"></span></div>
+            </div>
+          </div>
+          <div class="quota-panel">
+            <div class="panel-top">
+              <span class="panel-brand"><img src="icon.png" alt="" width="25" height="25"> OhMyTokens</span>
+              <span class="panel-controls" aria-hidden="true">⌁ &nbsp; ↻ &nbsp; ⚙</span>
+            </div>
+            <div class="quota-card amber">
+              <div class="provider"><span class="provider-icon claude-icon" aria-hidden="true">✳</span> Claude Code <span class="caret" aria-hidden="true">⌃</span></div>
+              <div class="meter-label">
+                <span>5 h</span>
+                <strong>18 %</strong>
+              </div>
+              <div class="meter" aria-hidden="true"><span style="--level: 18%"></span></div>
+              <div class="meter-note">
+                <span data-lang="fr">Renouv. à 17 h 30</span>
+                <span data-lang="en" hidden>Resets at 5:30 PM</span>
+                <span class="eta">
+                  <span data-lang="fr">Saturation ~45 min</span>
+                  <span data-lang="en" hidden>Limit in ~45 min</span>
+                </span>
+              </div>
+            </div>
+            <div class="quota-card violet">
+              <div class="provider"><span class="provider-icon codex-icon" aria-hidden="true">›_</span> Codex <span class="caret" aria-hidden="true">⌃</span></div>
+              <div class="meter-label">
+                <span data-lang="fr">7 jours</span>
+                <span data-lang="en" hidden>7 days</span>
+                <strong>72 %</strong>
+              </div>
+              <div class="meter" aria-hidden="true"><span style="--level: 72%"></span></div>
+            </div>
+            <div class="quota-card orange">
+              <div class="provider"><span class="provider-icon mistral-icon" aria-hidden="true">M</span> Mistral Vibe <span class="caret" aria-hidden="true">⌃</span></div>
+              <div class="meter-label">
+                <span data-lang="fr">Forfait</span>
+                <span data-lang="en" hidden>Plan allowance</span>
+                <strong>64 %</strong>
+              </div>
+              <div class="meter" aria-hidden="true"><span style="--level: 64%"></span></div>
+            </div>
+            <div class="panel-footer">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-lang="fr">Dernier relevé à 14 h 32</span>
+              <span data-lang="en" hidden>Last checked at 2:32 PM</span>
+            </div>
+          </div>
+        </div>
+        <figcaption>
+          <span data-lang="fr">Illustration du panneau · Données d’exemple</span>
+          <span data-lang="en" hidden>Panel illustration · Sample data</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="tools" aria-labelledby="tools-title">
+      <div class="wrap tools-inner">
+        <h2 id="tools-title">
+          <span data-lang="fr">Outils pris en charge</span>
+          <span data-lang="en" hidden>Supported tools</span>
+        </h2>
+        <ul>
+          <li>Codex</li>
+          <li>Claude Code</li>
+          <li>Antigravity</li>
+          <li>Grok Build</li>
+          <li>Mistral Vibe</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <div class="section-heading">
+        <h2 id="features-title">
+          <span data-lang="fr">Le temps de s’ajuster.</span>
+          <span data-lang="en" hidden>Time to adjust.</span>
+        </h2>
+        <p data-lang="fr">D’un coup d’œil, sachez si vous pouvez poursuivre votre session ou s’il est temps de changer d’outil.</p>
+        <p data-lang="en" hidden>See at a glance whether you can keep going or if it’s time to switch tools.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-symbol feature-panel" aria-hidden="true"><i></i></span>
+          <h3 data-lang="fr">Les quotas près de l’horloge</h3>
+          <h3 data-lang="en" hidden>Quotas by the clock</h3>
+          <p data-lang="fr">Consultez les pourcentages restants et les heures de renouvellement pour vos outils et vos comptes dans un même panneau.</p>
+          <p data-lang="en" hidden>See remaining percentages and reset times for your tools and accounts in one panel.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-symbol feature-clock" aria-hidden="true"><i></i></span>
+          <h3 data-lang="fr">Une estimation avant saturation</h3>
+          <h3 data-lang="en" hidden>An estimate before you hit the limit</h3>
+          <p data-lang="fr">Si votre quota baisse assez vite pour risquer de s’épuiser avant son renouvellement, le panneau estime le temps qu’il reste.</p>
+          <p data-lang="en" hidden>If your quota is dropping fast enough to run out before it resets, the panel estimates how much time you have left.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-symbol feature-alert" aria-hidden="true"><i></i></span>
+          <h3 data-lang="fr">Une alerte au bon moment</h3>
+          <h3 data-lang="en" hidden>A heads-up when you need it</h3>
+          <p data-lang="fr">Choisissez à partir de quel seuil Windows vous avertit. Vous pouvez aussi être prévenu quand un quota se renouvelle.</p>
+          <p data-lang="en" hidden>Choose when Windows should warn you about a low quota. You can also get a notification when a quota resets.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="plans-section" id="plans" aria-labelledby="plans-title">
+      <div class="section wrap">
+        <div class="section-heading">
+          <h2 id="plans-title">
+            <span data-lang="fr">Suivi gratuit. Analyses avec Pro.</span>
+            <span data-lang="en" hidden>Free tracking. Analytics with Pro.</span>
+          </h2>
+        </div>
+        <div class="plan-grid">
+          <article class="plan">
+            <h3 data-lang="fr">Gratuit</h3>
+            <h3 data-lang="en" hidden>Free</h3>
+            <p class="price">0 €</p>
+            <ul class="check-list">
+              <li><span data-lang="fr">Panneau des quotas et suivi multi-comptes</span><span data-lang="en" hidden>Quota panel and multi-account tracking</span></li>
+              <li><span data-lang="fr">Alertes de quota réglables</span><span data-lang="en" hidden>Custom quota alerts</span></li>
+              <li><span data-lang="fr">Estimation avant saturation</span><span data-lang="en" hidden>Time-to-limit estimates</span></li>
+            </ul>
+          </article>
+          <article class="plan plan-pro">
+            <h3>Pro</h3>
+            <p class="price">
+              <span data-lang="fr">49,90 € <small>/ an</small></span>
+              <span data-lang="en" hidden>€49.90 <small>/ year</small></span>
+            </p>
+            <ul class="check-list">
+              <li><span data-lang="fr">Historique des quotas et analyses d’usage</span><span data-lang="en" hidden>Quota history and usage analytics</span></li>
+              <li><span data-lang="fr">Synchronisation Multi-PC</span><span data-lang="en" hidden>Multi-PC sync</span></li>
+              <li><span data-lang="fr">Accès aux données depuis vos outils IA via MCP</span><span data-lang="en" hidden>Access usage data from your AI tools via MCP</span></li>
+            </ul>
+            <p class="trial">
+              <strong data-lang="fr">14 jours d’essai sans carte bancaire.</strong>
+              <strong data-lang="en" hidden>14-day trial, no credit card required.</strong>
+              <span data-lang="fr">Ouvrez les analyses dans l’application pour commencer.</span>
+              <span data-lang="en" hidden>Open Analytics in the app to get started.</span>
+            </p>
+          </article>
+        </div>
+        <div class="plans-action">
+          <a class="button button-primary" href="https://github.com/masskrdjn/ohmytokens-downloads/releases/latest">
+            <span class="download-icon" aria-hidden="true"></span>
+            <span data-lang="fr">Télécharger pour Windows</span>
+            <span data-lang="en" hidden>Download for Windows</span>
+          </a>
+          <span class="install-note" data-lang="fr">Décompressez l’archive x64 et lancez <code>OhMyTokens.exe</code>.</span>
+          <span class="install-note" data-lang="en" hidden>Extract the x64 archive and run <code>OhMyTokens.exe</code>.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#main">
+        <img src="icon.png" alt="" width="30" height="30">
+        <span>OhMyTokens</span>
+      </a>
+      <div class="footer-links">
+        <a href="privacy.html">
+          <span data-lang="fr">Confidentialité</span>
+          <span data-lang="en" hidden>Privacy</span>
+        </a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
