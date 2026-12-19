@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support | OhMyTokens</title><link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:780px;padding:24px;color:#c5cfdf;background:#0b0e16;font:17px/1.65 system-ui,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #293142;padding-bottom:22px}
+nav a{display:flex;align-items:center;gap:12px;font-weight:650;color:white;text-decoration:none}
+a{color:#7eead9;text-underline-offset:4px}a:hover{text-decoration:underline}h1,h2{color:#fafbff;line-height:1.15;letter-spacing:-.03em}h1{font-size:clamp(2rem,7vw,3.8rem);margin:48px 0 16px}h2{font-size:1.35rem;margin-top:36px}small{color:#aab8cf}article{padding-bottom:50px}code{overflow-wrap:anywhere}button{background:none;color:#7eead9;border:1px solid #495568;border-radius:20px;padding:8px 16px;cursor:pointer}
+</style></head><body>
+<nav><a href="./"><img src="icon.png" alt="" width="34" height="34">OhMyTokens</a><button type="button" id="toggle">English</button></nav>
+<main><article lang="fr" id="fr">
+<h1>Besoin d’aide ?</h1>
+<p>Contactez le support OhMyTokens à <a href="mailto:ohmytokens@gmail.com">ohmytokens@gmail.com</a>. Indiquez la version de Windows, la version de l’application et ce que vous faisiez au moment du problème. Masquez vos identifiants, clés et conversations sur les captures.</p>
+<h2>Un quota manque</h2><p>Vérifiez que l’outil concerné est installé et connecté dans le bon environnement (Windows ou WSL). Pour Mistral Vibe, lancez <code>vibe</code> et vérifiez <code>/usage</code>. Revenez au panneau et cliquez sur <strong>Actualiser</strong>.</p>
+<h2>Retrouver votre accès Pro</h2><p>Ouvrez Réglages → Général → Compte &amp; abonnement. Connectez-vous avec l’adresse utilisée sur Polar puis actualisez votre statut. Pour une demande de résiliation ou de suppression du compte, écrivez-nous depuis cette adresse en indiquant votre demande.</p>
+<p><a href="privacy.html?lang=fr">Confidentialité</a> · <a href="./">Accueil</a></p></article>
+<article lang="en" id="en">
+<h1>Need help?</h1>
+<p>Email OhMyTokens support at <a href="mailto:ohmytokens@gmail.com">ohmytokens@gmail.com</a>. Include your Windows version, app version and the steps leading to the issue. Hide account details, keys and conversations in screenshots.</p>
+<h2>A quota is missing</h2><p>Check that the tool is installed and signed in on the correct system (Windows or WSL). For Mistral Vibe, launch <code>vibe</code> and check <code>/usage</code>. Return to the panel and click <strong>Refresh</strong>.</p>
+<h2>Restore Pro access</h2><p>Go to Settings → General → Account &amp; subscription. Sign in with the email used at Polar checkout and refresh your status. To request cancellation or account deletion, email us from that address and specify your request.</p>
+<p><a href="privacy.html?lang=en">Privacy</a> · <a href="./">Home</a></p></article></main>
+<script>
+const button=document.getElementById('toggle');
+function show(lang){document.documentElement.lang=lang;for(const a of document.querySelectorAll('article'))a.hidden=a.lang!==lang;button.textContent=lang==='fr'?'English':'Français';document.title=(lang==='fr'?'Assistance':'Support')+' | OhMyTokens'}
+button.onclick=()=>show(document.documentElement.lang==='fr'?'en':'fr');
+show(new URLSearchParams(location.search).get('lang')==='fr'?'fr':new URLSearchParams(location.search).get('lang')==='en'?'en':navigator.language.startsWith('fr')?'fr':'en')
+</script></body></html>

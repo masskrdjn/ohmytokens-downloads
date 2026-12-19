@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Confidentialité · Privacy | OhMyTokens</title><link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:780px;padding:24px;color:#c5cfdf;background:#0b0e16;font:17px/1.65 system-ui,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #293142;padding-bottom:22px}
+nav a{display:flex;align-items:center;gap:12px;font-weight:650;color:white;text-decoration:none}
+a{color:#7eead9;text-underline-offset:4px}a:hover{text-decoration:underline}h1,h2{color:#fafbff;line-height:1.15;letter-spacing:-.03em}h1{font-size:clamp(2rem,7vw,3.8rem);margin:48px 0 16px}h2{font-size:1.35rem;margin-top:36px}small{color:#aab8cf}article{padding-bottom:50px}code{overflow-wrap:anywhere}button{background:none;color:#7eead9;border:1px solid #495568;border-radius:20px;padding:8px 16px;cursor:pointer}
+</style></head><body>
+<nav><a href="./"><img src="icon.png" alt="" width="34" height="34">OhMyTokens</a><button type="button" id="toggle">English</button></nav>
+<main><article lang="fr" id="fr">
+<h1>Confidentialité</h1><small>Application Windows et site · 19 décembre 2026</small>
+<p>Le suivi des quotas fonctionne sans compte OhMyTokens. Les analyses sont enregistrées sur votre ordinateur par défaut. Pour toute question ou demande de suppression de compte, écrivez à <a href="mailto:ohmytokens@gmail.com">ohmytokens@gmail.com</a>.</p>
+<h2>Sur votre ordinateur</h2>
+<p>Pour afficher les quotas et leurs dates de renouvellement, OhMyTokens consulte les outils IA installés et leurs sessions connectées, y compris sous WSL. Les relevés peuvent contacter le fournisseur concerné. Les analyses lisent les journaux locaux pour compter les tokens et estimer les coûts. Elles peuvent inclure des noms de sessions issus des premiers échanges, des dossiers de projet, des modèles, des heures d’activité, des identifiants de profil et le nom du PC.</p>
+<p>Les réglages, l’historique et les rapports restent dans le profil Windows, notamment dans <code>%LOCALAPPDATA%\OhMyTokens</code>. Pour effacer les données locales, désactivez la synchronisation, fermez l’application et supprimez les données concernées après avoir sauvegardé ce que vous souhaitez conserver. Les journaux d’origine peuvent être réimportés lors d’une prochaine collecte.</p>
+<h2>Compte et abonnement</h2>
+<p>Supabase gère la connexion, la récupération du compte et les droits Pro. Lors d’un achat, votre adresse e-mail peut être préremplie sur la page de paiement de Polar. Polar traite le paiement. L’adresse, les identifiants de commande et d’abonnement, les dates et les statuts de paiement servent à attribuer ou retirer les droits Pro. L’historique local des sessions n’est pas nécessaire à cette vérification.</p>
+<h2>Partage facultatif</h2>
+<p>La synchronisation transfère des archives d’activité vers le dossier ou le service que vous choisissez (OneDrive, Google Drive ou Dropbox). Les jetons de connexion cloud sont protégés localement par Windows. Les exports et les copies synchronisées restent à gérer sur chaque appareil et chez le fournisseur. Les clients MCP que vous configurez peuvent demander les quotas, leur historique et les résumés d’usage. Vérifiez leurs paramètres avant de partager ces informations.</p>
+<h2>Site, mises à jour et assistance</h2>
+<p>Ce site est hébergé sur GitHub Pages et n’intègre aucun outil de mesure d’audience. GitHub peut traiter des données techniques, comme l’adresse IP, lors des visites, téléchargements et vérifications de mises à jour de la version GitHub. Microsoft gère les installations et mises à jour de la version Store. Si vous contactez le support, votre adresse et votre message servent à répondre à votre demande. Ne transmettez ni clé API ni journal privé.</p>
+<p>Pour demander l’accès, la correction ou la suppression des informations associées à votre compte, contactez <a href="mailto:ohmytokens@gmail.com">ohmytokens@gmail.com</a> depuis l’adresse concernée. Précisez séparément toute demande relative à votre abonnement ou à vos factures.</p>
+</article>
+<article lang="en" id="en">
+<h1>Privacy</h1><small>Windows app and website · December 19, 2026</small>
+<p>Quota tracking works without an OhMyTokens account. Analytics are stored on your computer by default. For questions or account deletion requests, email <a href="mailto:ohmytokens@gmail.com">ohmytokens@gmail.com</a>.</p>
+<h2>On your computer</h2>
+<p>OhMyTokens checks installed AI tools and their signed-in sessions, including WSL, to display quotas and reset dates. These checks may contact the relevant provider. Analytics read local logs to count tokens and estimate costs. They may include session names derived from opening messages, project folder names, models, activity times, profile identifiers and your PC name.</p>
+<p>Settings, history and reports are stored in your Windows profile, including <code>%LOCALAPPDATA%\OhMyTokens</code>. To clear local data, disable sync, close the app and remove the relevant files after backing up anything you want to keep. Original logs can be imported again during subsequent collection.</p>
+<h2>Accounts and subscriptions</h2>
+<p>Supabase handles sign-in, account recovery and Pro access. Your email may be prefilled on Polar’s checkout page. Polar processes payments. Your email, order and subscription IDs, dates and payment status are used to grant or revoke Pro access. Local session history is not needed for this check.</p>
+<h2>Optional sharing</h2>
+<p>Sync transfers activity archives to a folder or service you choose (OneDrive, Google Drive or Dropbox). Windows protects cloud access tokens locally. Manage exports and synced copies separately on each computer and cloud service. MCP clients you configure can request quotas, quota history and usage summaries. Review their settings before sharing this information.</p>
+<h2>Website, updates and support</h2>
+<p>This website runs on GitHub Pages without audience analytics. GitHub may process technical data such as IP addresses during visits, downloads and update checks for the GitHub version. Microsoft handles Store installations and updates. If you contact support, your address and message are used to answer your request. Please keep API keys and private logs out of support messages.</p>
+<p>To request access, correction or deletion of account information, contact <a href="mailto:ohmytokens@gmail.com">ohmytokens@gmail.com</a> from the email address linked to your account. Specify any subscription or invoice requests separately.</p>
+</article></main>
+<script>
+const button=document.getElementById('toggle');
+function show(lang){document.documentElement.lang=lang;for(const a of document.querySelectorAll('article'))a.hidden=a.lang!==lang;button.textContent=lang==='fr'?'English':'Français';document.title=(lang==='fr'?'Confidentialité':'Privacy')+' | OhMyTokens'}
+button.onclick=()=>show(document.documentElement.lang==='fr'?'en':'fr');
+show(new URLSearchParams(location.search).get('lang')==='fr'?'fr':new URLSearchParams(location.search).get('lang')==='en'?'en':navigator.language.startsWith('fr')?'fr':'en')
+</script></body></html>
