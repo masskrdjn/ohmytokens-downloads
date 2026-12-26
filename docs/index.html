@@ -7,33 +7,25 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#100e17">
   <meta name="description" content="OhMyTokens affiche les quotas de vos outils IA dans un panneau Windows gratuit. Voyez ce qu’il reste et anticipez la saturation." data-en="OhMyTokens shows your AI tool quotas in a free Windows panel. See what’s left and anticipate when you might hit a limit.">
-  <title data-en="OhMyTokens | Keep an eye on your AI quotas">OhMyTokens | Gardez un œil sur vos quotas IA</title>
+  <title data-en="OhMyTokens | All your AI quotas, right by the clock">OhMyTokens | Tous vos quotas IA, au coin de l’écran</title>
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="top.css">
   <script defer src="site.js"></script>
+  <script defer src="top.js"></script>
+  <script defer src="home.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">
-    <span data-lang="fr">Aller au contenu</span>
-    <span data-lang="en" hidden>Skip to content</span>
-  </a>
+  <a class="skip-link" href="#main"><span data-lang="fr">Aller au contenu</span><span data-lang="en" hidden>Skip to content</span></a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#main">
-        <img src="icon.png" alt="" width="34" height="34">
-        <span>OhMyTokens</span>
-      </a>
+      <a class="brand" href="#main"><img src="icon.png" alt="" width="34" height="34"><span>OhMyTokens</span></a>
       <nav class="site-nav" aria-label="Navigation">
-        <a href="#features">
-          <span data-lang="fr">Fonctionnalités</span>
-          <span data-lang="en" hidden>Features</span>
-        </a>
-        <a href="#plans">
-          <span data-lang="fr">Tarifs</span>
-          <span data-lang="en" hidden>Pricing</span>
-        </a>
-        <a href="mcp.html?lang=fr" data-lang="fr">Guide MCP</a>
-        <a href="mcp.html?lang=en" data-lang="en" hidden>MCP guide</a>
+        <a href="#features">Quotas</a>
+        <a href="#analytics"><span data-lang="fr">Analyses</span><span data-lang="en" hidden>Analytics</span></a>
+        <a href="#plans"><span data-lang="fr">Tarifs</span><span data-lang="en" hidden>Pricing</span></a>
+        <a href="mcp.html?lang=fr" data-lang="fr">Guide MCP</a><a href="mcp.html?lang=en" data-lang="en" hidden>MCP guide</a>
       </nav>
       <div class="language" id="language" role="group" aria-label="Langue" hidden>
         <button type="button" lang="fr" aria-label="Français" aria-pressed="true" data-select-language="fr">FR</button>
@@ -42,203 +34,193 @@
     </div>
   </header>
 
-  <main id="main" tabindex="-1">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <div class="platform">
-          <span class="windows-icon" aria-hidden="true"></span>
-          Windows x64
+  <main id="main" class="home" tabindex="-1">
+    <section class="desk" aria-labelledby="hero-title">
+      <div class="wallpaper" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="wrap desk-inner">
+        <div class="pitch">
+          <h1 id="hero-title"><span data-lang="fr">Tous vos quotas IA, <em>au coin de l’écran.</em></span><span data-lang="en" hidden>All your AI quotas, <em>right by the clock.</em></span></h1>
+          <p data-lang="fr">Un seul panneau Windows montre ce qu’il vous reste sur chaque outil, quand ça se renouvelle et lequel utiliser maintenant.</p><p data-lang="en" hidden>One Windows panel shows what you have left on each tool, when it resets and which one to use now.</p>
+          <div class="pitch-action">
+            <a class="button button-primary" href="https://apps.microsoft.com/detail/9nbqb4245jbl?hl=fr-FR&amp;gl=FR" data-lang="fr">Installer gratuitement</a><a class="button button-primary" href="https://apps.microsoft.com/detail/9nbqb4245jbl?hl=en-US&amp;gl=US" data-lang="en" hidden>Install for free</a>
+            <a class="more" href="#analytics"><span data-lang="fr">Voir les analyses</span><span data-lang="en" hidden>See the analytics</span></a>
+          </div>
+          <p class="terms" data-lang="fr">Le suivi des quotas est gratuit, sans limite de durée. Sur le Microsoft Store, pour Windows 10 et 11.</p><p class="terms" data-lang="en" hidden>Quota tracking is free, with no time limit. On the Microsoft Store, for Windows 10 and 11.</p>
         </div>
-        <h1 id="hero-title">
-          <span data-lang="fr">Gardez le fil.<br><em>Voyez venir la limite.</em></span>
-          <span data-lang="en" hidden>Stay in flow.<br><em>See the limit coming.</em></span>
-        </h1>
-        <p data-lang="fr">Retrouvez les quotas de vos outils IA dans un panneau près de l’horloge. Voyez ce qu’il vous reste et quand ça se renouvelle, sans quitter votre projet.</p>
-        <p data-lang="en" hidden>See your AI tool quotas in a panel by the Windows clock. Check what’s left and when it resets without leaving your project.</p>
-        <div class="hero-action">
-          <a class="button button-primary" href="https://apps.microsoft.com/detail/9nbqb4245jbl?hl=fr-FR&amp;gl=FR" data-lang="fr">Installer depuis le Microsoft Store</a>
-          <a class="button button-primary" href="https://apps.microsoft.com/detail/9nbqb4245jbl?hl=en-US&amp;gl=US" data-lang="en" hidden>Install from the Microsoft Store</a>
-          <a href="mcp.html?lang=fr" data-lang="fr">Voir la démo MCP</a>
-          <a href="mcp.html?lang=en" data-lang="en" hidden>See the MCP demo</a>
+        <div class="panel" id="panel"><img src="img/panneau-fr.webp" width="900" height="1455" alt="Panneau OhMyTokens avec des données d’exemple : Mistral Vibe a le plus de marge avec 74 %. Claude Code a 42 % restants sur 5 heures, avec une saturation estimée dans 59 minutes. Codex a 88 % restants." data-lang="fr"><img src="img/panneau-en.webp" width="900" height="1455" alt="OhMyTokens panel with sample data: Mistral Vibe has the most headroom at 74%. Claude Code has 42% left on its 5-hour quota, with the limit expected in 59 minutes. Codex has 88% left." data-lang="en" hidden></div>
+      </div>
+      <div class="taskbar">
+        <div class="wrap taskbar-inner">
+          <ul>
+            <li><img src="img/claude.png" alt="" width="22" height="22"><span>Claude Code</span></li>
+            <li><img src="img/codex.png" alt="" width="22" height="22"><span>Codex</span></li>
+            <li><img src="img/antigravity.png" alt="" width="22" height="22"><span>Antigravity</span></li>
+            <li><img src="img/grok.png" alt="" width="22" height="22"><span>Grok Build</span></li>
+            <li><img src="img/mistral.svg" alt="" width="22" height="22"><span>Mistral Vibe</span></li>
+          </ul>
+          <div class="tray">
+            <button type="button" id="tray" aria-controls="panel" aria-expanded="true"><img src="icon.png" alt="" width="24" height="24"><span class="sr"><span data-lang="fr">Panneau OhMyTokens</span><span data-lang="en" hidden>OhMyTokens panel</span></span></button>
+            <span class="clock" aria-hidden="true"><span data-lang="fr">21:15</span><span data-lang="en" hidden>9:15 PM</span></span>
+          </div>
         </div>
       </div>
+    </section>
 
-      <figure class="preview">
-        <div class="preview-stage">
-          <div class="terminal" aria-hidden="true">
-            <div class="terminal-top">
-              <span class="terminal-tab"><span class="terminal-glyph">›_</span> PowerShell</span>
-              <span class="terminal-tools">— &nbsp; □ &nbsp; ×</span>
-            </div>
-            <div class="terminal-body">
-              <div><span class="terminal-prompt">PS</span> C:\dev\workspace&gt; <span class="terminal-command">git status</span></div>
-              <div class="terminal-output">On branch main</div>
-              <div class="terminal-output">nothing to commit, working tree clean</div>
-              <div class="terminal-next"><span class="terminal-prompt">PS</span> C:\dev\workspace&gt; <span class="terminal-cursor"></span></div>
-            </div>
-          </div>
-          <div class="quota-panel">
-            <div class="panel-top">
-              <span class="panel-brand"><img src="icon.png" alt="" width="25" height="25"> OhMyTokens</span>
-              <span class="panel-controls" aria-hidden="true">⌁ &nbsp; ↻ &nbsp; ⚙</span>
-            </div>
-            <div class="quota-card amber">
-              <div class="provider"><span class="provider-icon claude-icon" aria-hidden="true">✳</span> Claude Code <span class="caret" aria-hidden="true">⌃</span></div>
-              <div class="meter-label">
-                <span>5 h</span>
-                <strong>18 %</strong>
-              </div>
-              <div class="meter" aria-hidden="true"><span style="--level: 18%"></span></div>
-              <div class="meter-note">
-                <span data-lang="fr">Renouv. à 17 h 30</span>
-                <span data-lang="en" hidden>Resets at 5:30 PM</span>
-                <span class="eta">
-                  <span data-lang="fr">Saturation ~45 min</span>
-                  <span data-lang="en" hidden>Limit in ~45 min</span>
-                </span>
-              </div>
-            </div>
-            <div class="quota-card violet">
-              <div class="provider"><span class="provider-icon codex-icon" aria-hidden="true">›_</span> Codex <span class="caret" aria-hidden="true">⌃</span></div>
-              <div class="meter-label">
-                <span data-lang="fr">7 jours</span>
-                <span data-lang="en" hidden>7 days</span>
-                <strong>72 %</strong>
-              </div>
-              <div class="meter" aria-hidden="true"><span style="--level: 72%"></span></div>
-            </div>
-            <div class="quota-card orange">
-              <div class="provider"><span class="provider-icon mistral-icon" aria-hidden="true">M</span> Mistral Vibe <span class="caret" aria-hidden="true">⌃</span></div>
-              <div class="meter-label">
-                <span data-lang="fr">Forfait</span>
-                <span data-lang="en" hidden>Plan allowance</span>
-                <strong>64 %</strong>
-              </div>
-              <div class="meter" aria-hidden="true"><span style="--level: 64%"></span></div>
-            </div>
-            <div class="panel-footer">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span data-lang="fr">Dernier relevé à 14 h 32</span>
-              <span data-lang="en" hidden>Last checked at 2:32 PM</span>
-            </div>
-          </div>
+    <section class="block wrap" id="features" aria-labelledby="features-title">
+      <div class="block-head">
+        <h2 id="features-title"><span data-lang="fr">Sachez-le avant d’être bloqué.</span><span data-lang="en" hidden>Know before you get cut off.</span></h2>
+        <p data-lang="fr">Ces fonctions sont gratuites, sans compte à créer.</p><p data-lang="en" hidden>These features are free, with no account to create.</p>
+      </div>
+      <div class="moments">
+        <article>
+          <div class="tile tile-violet"><img src="img/choix-fr.webp" width="736" height="401" alt="Carte « Quel outil maintenant ? » : Mistral Vibe a 74 % de marge, Antigravity se renouvelle à 22:03." loading="lazy" data-lang="fr"><img src="img/choix-en.webp" width="736" height="401" alt="“Which tool now?” card: Mistral Vibe has 74% headroom, Antigravity resets at 10:03 PM." loading="lazy" data-lang="en" hidden></div>
+          <h3><span data-lang="fr">Quel outil a encore de la marge ?</span><span data-lang="en" hidden>Which tool still has headroom?</span></h3>
+          <p data-lang="fr">Le panneau compare la limite la plus serrée de chaque outil. Il indique celui qui laisse le plus de marge, puis le prochain à se renouveler.</p><p data-lang="en" hidden>The panel compares the tightest limit of each tool. It points to the one with the most headroom, then the next one to reset.</p>
+        </article>
+        <article>
+          <div class="tile tile-mint"><img src="img/estimation-fr.webp" width="736" height="395" alt="Carte Claude Code : 42 % restants sur 5 heures, saturation estimée dans environ 59 minutes." loading="lazy" data-lang="fr"><img src="img/estimation-en.webp" width="736" height="395" alt="Claude Code card: 42% left on the 5-hour quota, limit expected in about 59 minutes." loading="lazy" data-lang="en" hidden></div>
+          <h3><span data-lang="fr">À ce rythme, combien de temps ?</span><span data-lang="en" hidden>At this pace, how long?</span></h3>
+          <p data-lang="fr">Si un quota baisse trop vite pour tenir jusqu’à son renouvellement, le panneau estime quand il sera épuisé.</p><p data-lang="en" hidden>If a quota is dropping too fast to last until it resets, the panel estimates when it will run out.</p>
+        </article>
+      </div>
+      <div class="facts facts-2">
+        <div>
+          <h3><span data-lang="fr">Une alerte au seuil que vous choisissez</span><span data-lang="en" hidden>An alert at the level you choose</span></h3>
+          <p data-lang="fr">Windows vous prévient quand un quota devient bas. Il peut aussi vous dire quand il se renouvelle.</p><p data-lang="en" hidden>Windows warns you when a quota runs low. It can also tell you when one resets.</p>
         </div>
-        <figcaption>
-          <span data-lang="fr">Illustration du panneau · Données d’exemple</span>
-          <span data-lang="en" hidden>Panel illustration · Sample data</span>
-        </figcaption>
+        <div>
+          <h3><span data-lang="fr">Un survol suffit</span><span data-lang="en" hidden>Just hover</span></h3>
+          <p data-lang="fr">Passez la souris sur l’icône près de l’horloge pour lire vos quotas sans ouvrir le panneau.</p><p data-lang="en" hidden>Rest the pointer on the icon by the clock to read your quotas without opening the panel.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="analytics" aria-labelledby="analytics-title">
+      <div class="block wrap">
+        <div class="block-head">
+          <h2 id="analytics-title"><span data-lang="fr">Et quand vous voulez savoir où partent vos tokens.</span><span data-lang="en" hidden>And when you want to know where your tokens go.</span></h2>
+          <p data-lang="fr">Les analyses Pro réunissent les tokens, les sessions et le coût équivalent API de vos outils. Essayez-les 14 jours, sans carte bancaire.</p><p data-lang="en" hidden>Pro analytics bring together the tokens, sessions and API-equivalent cost of your tools. Try them for 14 days, no credit card required.</p>
+        </div>
+        <div class="shot"><img src="img/analyses-fr.webp" width="1920" height="1080" alt="Fenêtre Analyses : activité quotidienne par outil, quota restant sur 7 jours, coût équivalent API et nombre de sessions." loading="lazy" data-lang="fr"><img src="img/analyses-en.webp" width="1920" height="1080" alt="Analytics window: daily activity by tool, remaining 7-day quota, API-equivalent cost and number of sessions." loading="lazy" data-lang="en" hidden></div>
+        <div class="closeups">
+          <article>
+            <div class="shot from-bottom"><img src="img/session-fr.webp" width="376" height="366" alt="Détail d’une session Claude Code : 1,75 million de tokens, 89,8 % de cache, 0,96 $ de coût équivalent API." loading="lazy" data-lang="fr"><img src="img/session-en.webp" width="376" height="366" alt="Details of a Claude Code session: 1.75 million tokens, 89.8% cache, $0.96 API-equivalent cost." loading="lazy" data-lang="en" hidden></div>
+            <div>
+              <h3><span data-lang="fr">Ce qu’a coûté une session</span><span data-lang="en" hidden>What a session cost</span></h3>
+              <p data-lang="fr">Retrouvez chaque session par son nom, avec ses tokens, son cache et ses sous-agents.</p><p data-lang="en" hidden>Find each session by name, with its tokens, cache and subagents.</p>
+            </div>
+          </article>
+          <article>
+            <div class="shot from-right"><img src="img/abonnements-fr.webp" width="660" height="286" alt="Rentabilité des abonnements : 152,76 $ d’abonnements au prorata, usage équivalent à 1,7 fois ce prix." loading="lazy" data-lang="fr"><img src="img/abonnements-en.webp" width="660" height="286" alt="Subscription return: $152.76 of pro-rated plans, usage worth 1.7 times that price." loading="lazy" data-lang="en" hidden></div>
+            <div>
+              <h3><span data-lang="fr">Si vos abonnements sont rentables</span><span data-lang="en" hidden>Whether your plans pay off</span></h3>
+              <p data-lang="fr">Indiquez ce que vous payez. L’application le compare au prix de votre usage au tarif public de l’API.</p><p data-lang="en" hidden>Enter what you pay. The app compares it with what your usage would cost at public API rates.</p>
+            </div>
+          </article>
+        </div>
+        <p class="caption" data-lang="fr">Vraies fenêtres de l’application, avec des données d’exemple.</p><p class="caption" data-lang="en" hidden>Actual app windows, with sample data.</p>
+      </div>
+    </section>
+
+    <section class="block wrap ask" aria-labelledby="ask-title">
+      <div>
+        <h2 id="ask-title"><span data-lang="fr">Ou demandez à votre assistant.</span><span data-lang="en" hidden>Or ask your assistant.</span></h2>
+        <p data-lang="fr">Connecté par MCP, votre assistant lit vos quotas et vos analyses sans pouvoir les modifier. Dans l’application, un bouton le configure pour Codex, Claude Code, Antigravity ou Grok Build.</p><p data-lang="en" hidden>Connected through MCP, your assistant can read your quotas and analytics but not change them. In the app, one button sets it up for Codex, Claude Code, Antigravity or Grok Build.</p>
+        <p data-lang="fr">Inclus dans Pro et dans l’essai de 14 jours.</p><p data-lang="en" hidden>Included in Pro and in the 14-day trial.</p>
+        <a class="more" href="mcp.html?lang=fr" data-lang="fr">Suivre le guide MCP</a><a class="more" href="mcp.html?lang=en" data-lang="en" hidden>Follow the MCP guide</a>
+      </div>
+      <figure class="chat">
+        <p class="from-you"><span data-lang="fr">Selon OhMyTokens, quel outil a encore de la marge ?</span><span data-lang="en" hidden>According to OhMyTokens, which tool still has headroom?</span></p>
+        <div class="from-it">
+          <code>ohmytokens · get_quotas</code>
+          <p data-lang="fr"><strong>Mistral Vibe</strong>, avec 74 % de son forfait. Claude Code baisse vite : il reste 42 % sur 5 h, épuisés dans environ 59 minutes à ce rythme.</p><p data-lang="en" hidden><strong>Mistral Vibe</strong>, with 74% of its plan left. Claude Code is dropping fast: 42% left on the 5-hour quota, gone in about 59 minutes at this pace.</p>
+        </div>
+        <p class="from-you"><span data-lang="fr">Et mon usage sur 30 jours ?</span><span data-lang="en" hidden>And my usage over 30 days?</span></p>
+        <div class="from-it">
+          <code>ohmytokens · get_usage_summary</code>
+          <p data-lang="fr">320 millions de tokens, pour un coût équivalent API d’environ 263 $.</p><p data-lang="en" hidden>320 million tokens, for an API-equivalent cost of about $263.</p>
+        </div>
+        <figcaption><span data-lang="fr">Exemple de conversation, données fictives</span><span data-lang="en" hidden>Example conversation, fictional data</span></figcaption>
       </figure>
     </section>
 
-    <section class="tools" aria-labelledby="tools-title">
-      <div class="wrap tools-inner">
-        <h2 id="tools-title">
-          <span data-lang="fr">Outils pris en charge</span>
-          <span data-lang="en" hidden>Supported tools</span>
-        </h2>
-        <ul>
-          <li>Codex</li>
-          <li>Claude Code</li>
-          <li>Antigravity</li>
-          <li>Grok Build</li>
-          <li>Mistral Vibe</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section wrap" id="features" aria-labelledby="features-title">
-      <div class="section-heading">
-        <h2 id="features-title">
-          <span data-lang="fr">Le temps de s’ajuster.</span>
-          <span data-lang="en" hidden>Time to adjust.</span>
-        </h2>
-        <p data-lang="fr">D’un coup d’œil, sachez si vous pouvez poursuivre votre session ou s’il est temps de changer d’outil.</p>
-        <p data-lang="en" hidden>See at a glance whether you can keep going or if it’s time to switch tools.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature">
-          <span class="feature-symbol feature-panel" aria-hidden="true"><i></i></span>
-          <h3 data-lang="fr">Les quotas près de l’horloge</h3>
-          <h3 data-lang="en" hidden>Quotas by the clock</h3>
-          <p data-lang="fr">Consultez les pourcentages restants et les heures de renouvellement pour vos outils et vos comptes dans un même panneau.</p>
-          <p data-lang="en" hidden>See remaining percentages and reset times for your tools and accounts in one panel.</p>
-        </article>
-        <article class="feature">
-          <span class="feature-symbol feature-clock" aria-hidden="true"><i></i></span>
-          <h3 data-lang="fr">Une estimation avant saturation</h3>
-          <h3 data-lang="en" hidden>An estimate before you hit the limit</h3>
-          <p data-lang="fr">Si votre quota baisse assez vite pour risquer de s’épuiser avant son renouvellement, le panneau estime le temps qu’il reste.</p>
-          <p data-lang="en" hidden>If your quota is dropping fast enough to run out before it resets, the panel estimates how much time you have left.</p>
-        </article>
-        <article class="feature">
-          <span class="feature-symbol feature-alert" aria-hidden="true"><i></i></span>
-          <h3 data-lang="fr">Une alerte au bon moment</h3>
-          <h3 data-lang="en" hidden>A heads-up when you need it</h3>
-          <p data-lang="fr">Choisissez à partir de quel seuil Windows vous avertit. Vous pouvez aussi être prévenu quand un quota se renouvelle.</p>
-          <p data-lang="en" hidden>Choose when Windows should warn you about a low quota. You can also get a notification when a quota resets.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="plans-section" id="plans" aria-labelledby="plans-title">
-      <div class="section wrap">
-        <div class="section-heading">
-          <h2 id="plans-title">
-            <span data-lang="fr">Suivi gratuit. Analyses avec Pro.</span>
-            <span data-lang="en" hidden>Free tracking. Analytics with Pro.</span>
-          </h2>
+    <section class="block wrap places" aria-labelledby="places-title">
+      <h2 id="places-title"><span data-lang="fr">Windows, WSL, plusieurs comptes, plusieurs PC.</span><span data-lang="en" hidden>Windows, WSL, several accounts, several PCs.</span></h2>
+      <div class="facts facts-3">
+        <div>
+          <h3><span data-lang="fr">Windows et WSL</span><span data-lang="en" hidden>Windows and WSL</span></h3>
+          <p data-lang="fr">OhMyTokens cherche vos outils sous Windows et dans vos distributions WSL. Il ne réveille pas en arrière-plan une distribution arrêtée.</p><p data-lang="en" hidden>OhMyTokens looks for your tools on Windows and in your WSL distributions. It does not wake a stopped distribution in the background.</p>
         </div>
+        <div>
+          <h3><span data-lang="fr">Comptes perso et pro</span><span data-lang="en" hidden>Personal and work accounts</span></h3>
+          <p data-lang="fr">Chaque compte reconnu a sa carte. Vous pouvez la renommer ou la masquer.</p><p data-lang="en" hidden>Each recognized account gets its own card. You can rename it or hide it.</p>
+        </div>
+        <div>
+          <h3><span data-lang="fr">Plusieurs PC, avec Pro</span><span data-lang="en" hidden>Several PCs, with Pro</span></h3>
+          <p data-lang="fr">Réunissez l’historique de vos ordinateurs avec Google Drive ou un dossier synchronisé.</p><p data-lang="en" hidden>Combine the history of your computers with Google Drive or a synced folder.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="plans" aria-labelledby="plans-title">
+      <div class="block wrap">
+        <h2 id="plans-title"><span data-lang="fr">Suivi gratuit. Analyses avec Pro.</span><span data-lang="en" hidden>Free tracking. Analytics with Pro.</span></h2>
         <div class="plan-grid">
           <article class="plan">
-            <h3 data-lang="fr">Gratuit</h3>
-            <h3 data-lang="en" hidden>Free</h3>
-            <p class="price">0 €</p>
+            <h3><span data-lang="fr">Gratuit</span><span data-lang="en" hidden>Free</span></h3>
+            <p class="price"><span data-lang="fr">0 €</span><span data-lang="en" hidden>€0</span></p>
             <ul class="check-list">
               <li><span data-lang="fr">Panneau des quotas et suivi multi-comptes</span><span data-lang="en" hidden>Quota panel and multi-account tracking</span></li>
               <li><span data-lang="fr">Alertes de quota réglables</span><span data-lang="en" hidden>Custom quota alerts</span></li>
               <li><span data-lang="fr">Estimation avant saturation</span><span data-lang="en" hidden>Time-to-limit estimates</span></li>
+              <li><span data-lang="fr">Sans compte OhMyTokens</span><span data-lang="en" hidden>No OhMyTokens account needed</span></li>
             </ul>
           </article>
           <article class="plan plan-pro">
             <h3>Pro</h3>
-            <p class="price">
-              <span data-lang="fr">49,90 € <small>/ an</small></span>
-              <span data-lang="en" hidden>€49.90 <small>/ year</small></span>
-            </p>
+            <p class="price"><span data-lang="fr">49,90 € <small>/ an</small></span><span data-lang="en" hidden>€49.90 <small>/ year</small></span></p>
             <ul class="check-list">
               <li><span data-lang="fr">Historique des quotas et analyses d’usage</span><span data-lang="en" hidden>Quota history and usage analytics</span></li>
+              <li><span data-lang="fr">Rentabilité de vos abonnements</span><span data-lang="en" hidden>Return on your subscriptions</span></li>
               <li><span data-lang="fr">Synchronisation Multi-PC</span><span data-lang="en" hidden>Multi-PC sync</span></li>
-              <li><a href="mcp.html?lang=fr" data-lang="fr">Consulter vos quotas et analyses depuis vos outils IA via MCP</a><a href="mcp.html?lang=en" data-lang="en" hidden>Check quotas and usage from your AI tools via MCP</a></li>
+              <li><span data-lang="fr">Quotas et analyses dans votre assistant, par MCP</span><span data-lang="en" hidden>Quotas and analytics in your assistant, through MCP</span></li>
             </ul>
             <p class="trial" id="trial">
-              <strong data-lang="fr">14 jours d’essai sans carte bancaire.</strong>
-              <strong data-lang="en" hidden>14-day trial, no credit card required.</strong>
-              <span data-lang="fr">Ouvrez les analyses dans l’application pour commencer.</span>
-              <span data-lang="en" hidden>Open Analytics in the app to get started.</span>
-              <a href="mcp.html?lang=fr#setup" data-lang="fr">Configurer le MCP pendant l’essai</a>
-              <a href="mcp.html?lang=en#setup" data-lang="en" hidden>Set up MCP during your trial</a>
+              <strong data-lang="fr">14 jours d’essai sans carte bancaire.</strong><strong data-lang="en" hidden>14-day trial, no credit card required.</strong>
+              <span data-lang="fr">Ouvrez les analyses dans l’application pour commencer.</span><span data-lang="en" hidden>Open Analytics in the app to get started.</span>
             </p>
           </article>
         </div>
         <div class="plans-action">
-          <a class="button button-primary" href="support.html?lang=fr" data-lang="fr">Aide et contact</a>
-          <a class="button button-primary" href="support.html?lang=en" data-lang="en" hidden>Help and contact</a>
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9nbqb4245jbl?hl=fr-FR&amp;gl=FR" data-lang="fr">Installer depuis le Microsoft Store</a><a class="button button-primary" href="https://apps.microsoft.com/detail/9nbqb4245jbl?hl=en-US&amp;gl=US" data-lang="en" hidden>Install from the Microsoft Store</a>
         </div>
+      </div>
+    </section>
+
+    <section class="block wrap faq" aria-labelledby="faq-title">
+      <div>
+        <h2 id="faq-title"><span data-lang="fr">Vos questions</span><span data-lang="en" hidden>Your questions</span></h2>
+        <p data-lang="fr">Une autre question ? <a href="support.html?lang=fr">Écrivez-nous</a>.</p><p data-lang="en" hidden>Something else? <a href="support.html?lang=en">Write to us</a>.</p>
+      </div>
+      <div class="answers">
+        <details><summary><span data-lang="fr">Que lit l’application sur mon PC ?</span><span data-lang="en" hidden>What does the app read on my PC?</span></summary><p data-lang="fr">Vos outils IA installés et leurs sessions connectées, pour afficher les quotas. Un relevé peut contacter le fournisseur de l’outil. Avec Pro, les analyses lisent aussi les journaux locaux de ces outils pour compter les tokens.</p><p data-lang="en" hidden>Your installed AI tools and their signed-in sessions, to show your quotas. A reading may contact the tool’s provider. With Pro, analytics also read these tools’ local logs to count tokens.</p></details>
+        <details><summary><span data-lang="fr">Mon historique quitte-t-il mon ordinateur ?</span><span data-lang="en" hidden>Does my history leave my computer?</span></summary><p data-lang="fr">Pas par défaut : il est enregistré sur votre PC. Si vous activez la synchronisation, il passe par le service que vous choisissez, par exemple votre Google Drive. Ces fichiers contiennent des compteurs, des dates, le nom du PC et les noms de vos sessions, parfois tirés de votre premier message. Le reste de vos conversations n’y figure pas. Un assistant connecté par MCP reçoit les données qu’il demande. <a href="privacy.html?lang=fr">Lire la page Confidentialité</a></p><p data-lang="en" hidden>Not by default: it is stored on your PC. If you turn on sync, it goes through the service you choose, such as your own Google Drive. Those files contain counts, dates, the PC name and your session names, sometimes taken from your first message. They do not contain the rest of your conversations. An assistant connected through MCP receives the data it asks for. <a href="privacy.html?lang=en">Read the privacy page</a></p></details>
+        <details><summary><span data-lang="fr">Faut-il créer un compte ?</span><span data-lang="en" hidden>Do I need an account?</span></summary><p data-lang="fr">Pas pour suivre vos quotas. Les analyses, la synchronisation et le MCP demandent un compte OhMyTokens, avec l’essai ou l’abonnement Pro.</p><p data-lang="en" hidden>Not to track your quotas. Analytics, sync and MCP need an OhMyTokens account, with the trial or a Pro subscription.</p></details>
+        <details><summary><span data-lang="fr">Que se passe-t-il après les 14 jours ?</span><span data-lang="en" hidden>What happens after the 14 days?</span></summary><p data-lang="fr">Rien n’est débité, puisque l’essai ne demande pas de carte. Le suivi des quotas reste gratuit. Pour garder les analyses, vous prenez Pro à 49,90 € par an.</p><p data-lang="en" hidden>Nothing is charged, since the trial does not ask for a card. Quota tracking stays free. To keep analytics, you subscribe to Pro at €49.90 per year.</p></details>
+        <details><summary><span data-lang="fr">Un quota peut-il manquer ?</span><span data-lang="en" hidden>Can a quota be missing?</span></summary><p data-lang="fr">Oui. Chaque relevé dépend du fournisseur et de votre session : l’outil doit être installé et connecté. Grok Build demande parfois une vérification dans son terminal. Le panneau indique alors ce qu’il faut faire.</p><p data-lang="en" hidden>Yes. Each reading depends on the provider and your session: the tool must be installed and signed in. Grok Build sometimes asks for a check in its terminal. The panel then tells you what to do.</p></details>
+        <details><summary><span data-lang="fr">Que veut dire « coût équivalent API » ?</span><span data-lang="en" hidden>What does “API-equivalent cost” mean?</span></summary><p data-lang="fr">C’est ce que vos tokens coûteraient au tarif public de l’API, en dollars. Il s’agit d’une estimation, pas d’une facture. Elle sert à comparer avec le prix de vos abonnements.</p><p data-lang="en" hidden>It is what your tokens would cost at public API rates, in US dollars. It is an estimate, not a bill. Use it to compare with the price of your subscriptions.</p></details>
+        <details><summary><span data-lang="fr">Quel PC faut-il ?</span><span data-lang="en" hidden>Which PC do I need?</span></summary><p data-lang="fr">Un PC 64 bits (x64) sous Windows 11, ou Windows 10 version 2004 ou ultérieure, avec au moins un des cinq outils installé.</p><p data-lang="en" hidden>A 64-bit (x64) PC running Windows 11, or Windows 10 version 2004 or later, with at least one of the five tools installed.</p></details>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a class="brand" href="#main">
-        <img src="icon.png" alt="" width="30" height="30">
-        <span>OhMyTokens</span>
-      </a>
+      <a class="brand" href="#main"><img src="icon.png" alt="" width="30" height="30"><span>OhMyTokens</span></a>
       <div class="footer-links">
-        <a href="privacy.html?lang=fr" data-lang="fr">Confidentialité</a>
-        <a href="privacy.html?lang=en" data-lang="en" hidden>Privacy</a>
-        <a href="support.html?lang=fr" data-lang="fr">Assistance</a>
-        <a href="support.html?lang=en" data-lang="en" hidden>Support</a>
+        <a href="mcp.html?lang=fr" data-lang="fr">Guide MCP</a><a href="mcp.html?lang=en" data-lang="en" hidden>MCP guide</a>
+        <a href="privacy.html?lang=fr" data-lang="fr">Confidentialité</a><a href="privacy.html?lang=en" data-lang="en" hidden>Privacy</a>
+        <a href="support.html?lang=fr" data-lang="fr">Assistance</a><a href="support.html?lang=en" data-lang="en" hidden>Support</a>
       </div>
     </div>
   </footer>
