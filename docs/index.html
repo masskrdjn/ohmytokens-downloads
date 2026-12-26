@@ -6,8 +6,8 @@
   <meta name="google-site-verification" content="2nkXzznwF4i9YxwEnYMSakk7rgEdRx8uMd61OlSFCUU">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#100e17">
-  <meta name="description" content="OhMyTokens affiche les quotas de vos outils IA dans un panneau Windows gratuit. Voyez ce qu’il reste et anticipez la saturation.">
-  <title>OhMyTokens | Gardez un œil sur vos quotas IA</title>
+  <meta name="description" content="OhMyTokens affiche les quotas de vos outils IA dans un panneau Windows gratuit. Voyez ce qu’il reste et anticipez la saturation." data-en="OhMyTokens shows your AI tool quotas in a free Windows panel. See what’s left and anticipate when you might hit a limit.">
+  <title data-en="OhMyTokens | Keep an eye on your AI quotas">OhMyTokens | Gardez un œil sur vos quotas IA</title>
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="stylesheet" href="site.css">
   <script defer src="site.js"></script>
@@ -32,6 +32,8 @@
           <span data-lang="fr">Tarifs</span>
           <span data-lang="en" hidden>Pricing</span>
         </a>
+        <a href="mcp.html?lang=fr" data-lang="fr">Guide MCP</a>
+        <a href="mcp.html?lang=en" data-lang="en" hidden>MCP guide</a>
       </nav>
       <div class="language" id="language" role="group" aria-label="Langue" hidden>
         <button type="button" lang="fr" aria-label="Français" aria-pressed="true" data-select-language="fr">FR</button>
@@ -54,12 +56,10 @@
         <p data-lang="fr">Retrouvez les quotas de vos outils IA dans un panneau près de l’horloge. Voyez ce qu’il vous reste et quand ça se renouvelle, sans quitter votre projet.</p>
         <p data-lang="en" hidden>See your AI tool quotas in a panel by the Windows clock. Check what’s left and when it resets without leaving your project.</p>
         <div class="hero-action">
-          <a class="button button-primary" href="support.html">
-            <span data-lang="fr">Aide et contact</span>
-            <span data-lang="en" hidden>Help and contact</span>
-          </a>
-          <span class="hero-note" data-lang="fr">Bientôt sur le Microsoft Store</span>
-          <span class="hero-note" data-lang="en" hidden>Coming to the Microsoft Store</span>
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9nbqb4245jbl?hl=fr-FR&amp;gl=FR" data-lang="fr">Installer depuis le Microsoft Store</a>
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9nbqb4245jbl?hl=en-US&amp;gl=US" data-lang="en" hidden>Install from the Microsoft Store</a>
+          <a href="mcp.html?lang=fr" data-lang="fr">Voir la démo MCP</a>
+          <a href="mcp.html?lang=en" data-lang="en" hidden>See the MCP demo</a>
         </div>
       </div>
 
@@ -208,23 +208,21 @@
             <ul class="check-list">
               <li><span data-lang="fr">Historique des quotas et analyses d’usage</span><span data-lang="en" hidden>Quota history and usage analytics</span></li>
               <li><span data-lang="fr">Synchronisation Multi-PC</span><span data-lang="en" hidden>Multi-PC sync</span></li>
-              <li><span data-lang="fr">Accès aux données depuis vos outils IA via MCP</span><span data-lang="en" hidden>Access usage data from your AI tools via MCP</span></li>
+              <li><a href="mcp.html?lang=fr" data-lang="fr">Consulter vos quotas et analyses depuis vos outils IA via MCP</a><a href="mcp.html?lang=en" data-lang="en" hidden>Check quotas and usage from your AI tools via MCP</a></li>
             </ul>
-            <p class="trial">
+            <p class="trial" id="trial">
               <strong data-lang="fr">14 jours d’essai sans carte bancaire.</strong>
               <strong data-lang="en" hidden>14-day trial, no credit card required.</strong>
               <span data-lang="fr">Ouvrez les analyses dans l’application pour commencer.</span>
               <span data-lang="en" hidden>Open Analytics in the app to get started.</span>
+              <a href="mcp.html?lang=fr#setup" data-lang="fr">Configurer le MCP pendant l’essai</a>
+              <a href="mcp.html?lang=en#setup" data-lang="en" hidden>Set up MCP during your trial</a>
             </p>
           </article>
         </div>
         <div class="plans-action">
-          <a class="button button-primary" href="support.html">
-            <span data-lang="fr">Aide et contact</span>
-            <span data-lang="en" hidden>Help and contact</span>
-          </a>
-          <span class="install-note" data-lang="fr">Téléchargement suspendu pendant la préparation de la version Microsoft Store.</span>
-          <span class="install-note" data-lang="en" hidden>Downloads are paused while we prepare the Microsoft Store release.</span>
+          <a class="button button-primary" href="support.html?lang=fr" data-lang="fr">Aide et contact</a>
+          <a class="button button-primary" href="support.html?lang=en" data-lang="en" hidden>Help and contact</a>
         </div>
       </div>
     </section>
@@ -237,11 +235,10 @@
         <span>OhMyTokens</span>
       </a>
       <div class="footer-links">
-        <a href="privacy.html">
-          <span data-lang="fr">Confidentialité</span>
-          <span data-lang="en" hidden>Privacy</span>
-        </a>
-        <a href="support.html">Support</a>
+        <a href="privacy.html?lang=fr" data-lang="fr">Confidentialité</a>
+        <a href="privacy.html?lang=en" data-lang="en" hidden>Privacy</a>
+        <a href="support.html?lang=fr" data-lang="fr">Assistance</a>
+        <a href="support.html?lang=en" data-lang="en" hidden>Support</a>
       </div>
     </div>
   </footer>

@@ -1,27 +1,23 @@
-const languages = {
-  fr: {
-    title: "OhMyTokens | Gardez un œil sur vos quotas IA",
-    description: "OhMyTokens affiche les quotas de vos outils IA dans un panneau Windows gratuit. Voyez ce qu’il reste et anticipez la saturation.",
-    language: "Langue",
-  },
-  en: {
-    title: "OhMyTokens | Keep an eye on your AI quotas",
-    description: "OhMyTokens shows your AI tool quotas in a free Windows panel. See what’s left and anticipate when you might hit a limit.",
-    language: "Language",
-  },
-};
-
+const languageLabels = { fr: "Langue", en: "Language" };
 const languageControls = document.getElementById("language");
 const languageButtons = document.querySelectorAll("[data-select-language]");
 const translatedContent = document.querySelectorAll("[data-lang]");
+const title = document.querySelector("title");
 const description = document.querySelector('meta[name="description"]');
+const metadata = {
+  fr: { title: title.textContent, description: description.content },
+  en: { title: title.dataset.en, description: description.dataset.en },
+};
 const storageKey = "ohmytokens-website-language";
 
 function isSupported(language) {
-  return Object.hasOwn(languages, language);
+  return Object.hasOwn(languageLabels, language);
 }
 
 function initialLanguage() {
+  const requestedLanguage = new URLSearchParams(location.search).get("lang");
+  if (isSupported(requestedLanguage)) return requestedLanguage;
+
   try {
     const savedLanguage = localStorage.getItem(storageKey);
     if (isSupported(savedLanguage)) return savedLanguage;
@@ -36,11 +32,11 @@ function initialLanguage() {
 }
 
 function showLanguage(language) {
-  const labels = languages[language];
+  const labels = metadata[language];
   document.documentElement.lang = language;
   document.title = labels.title;
   description.content = labels.description;
-  languageControls.setAttribute("aria-label", labels.language);
+  languageControls.setAttribute("aria-label", languageLabels[language]);
 
   for (const element of translatedContent) {
     element.hidden = element.dataset.lang !== language;
@@ -54,6 +50,9 @@ for (const button of languageButtons) {
   button.addEventListener("click", () => {
     const language = button.dataset.selectLanguage;
     showLanguage(language);
+    const url = new URL(location.href);
+    url.searchParams.set("lang", language);
+    history.replaceState(history.state, "", url);
     try {
       localStorage.setItem(storageKey, language);
     } catch {

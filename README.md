@@ -2,7 +2,7 @@
 
 [Français](#français) · [English](#english)
 
-[Site / Website](https://masskrdjn.github.io/ohmytokens-downloads/) · [Confidentialité / Privacy](https://masskrdjn.github.io/ohmytokens-downloads/privacy.html) · [Support](mailto:ohmytokens@gmail.com)
+[Site / Website](https://masskrdjn.github.io/ohmytokens-downloads/) · Guide MCP [FR](https://masskrdjn.github.io/ohmytokens-downloads/mcp.html?lang=fr) / [EN](https://masskrdjn.github.io/ohmytokens-downloads/mcp.html?lang=en) · [Confidentialité / Privacy](https://masskrdjn.github.io/ohmytokens-downloads/privacy.html) · [Support](mailto:ohmytokens@gmail.com)
 
 ## Français
 
@@ -10,7 +10,7 @@
 
 OhMyTokens affiche les quotas de Codex, Claude Code, Antigravity, Grok Build et **Mistral Vibe** dans un panneau Windows accessible près de l’horloge. La disponibilité des relevés dépend du fournisseur et de la session locale.
 
-**La version Windows x64 est en préparation pour le Microsoft Store.** Les téléchargements GitHub sont suspendus. Les anciennes installations ne recevront plus de mises à jour via GitHub. Le lien officiel sera publié sur le site après certification.
+**[Installez la version Windows x64 depuis le Microsoft Store](https://apps.microsoft.com/detail/9nbqb4245jbl?hl=fr-FR&gl=FR).** Les anciennes installations ne reçoivent plus de mises à jour via GitHub.
 
 Pour afficher les quotas d’un fournisseur, installez son outil en ligne de commande et connectez-vous à votre compte. Vous pouvez changer la langue dans **Réglages → Langue**.
 
@@ -22,7 +22,7 @@ Avec **Mistral Vibe**, connectez-vous dans `vibe`, vérifiez `/usage` puis cliqu
 
 OhMyTokens displays usage limits for Codex, Claude Code, Antigravity, Grok Build, and **Mistral Vibe** in a Windows panel you can open from the system tray. Usage data availability depends on the provider and your local session.
 
-**The Windows x64 version is being prepared for the Microsoft Store.** GitHub downloads are paused. Existing installations will no longer receive GitHub updates. The official link will appear on the website after certification.
+**[Install the Windows x64 version from the Microsoft Store](https://apps.microsoft.com/detail/9nbqb4245jbl?hl=en-US&gl=US).** Existing installations no longer receive GitHub updates.
 
 To see a provider’s usage limits, install its command-line tool and sign in to your account. You can change the language in **Settings → Language**.
 

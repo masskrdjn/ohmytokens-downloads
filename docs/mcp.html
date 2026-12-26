@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#100e17">
+  <meta name="description" content="Consultez les quotas, les tokens et les coûts estimés d’OhMyTokens depuis votre assistant IA. Démo et configuration MCP pour Windows." data-en="Check OhMyTokens quotas, token usage, and estimated costs from your AI assistant. See a demo and learn how to set up MCP on Windows.">
+  <title data-en="OhMyTokens MCP | AI quota demo and setup guide">MCP OhMyTokens | Démo des quotas IA et guide de configuration</title>
+  <link rel="alternate" hreflang="fr" href="https://masskrdjn.github.io/ohmytokens-downloads/mcp.html?lang=fr">
+  <link rel="alternate" hreflang="en" href="https://masskrdjn.github.io/ohmytokens-downloads/mcp.html?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://masskrdjn.github.io/ohmytokens-downloads/mcp.html">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+  <script defer src="mcp.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">
+    <span data-lang="fr">Aller au contenu</span>
+    <span data-lang="en" hidden>Skip to content</span>
+  </a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./?lang=fr" data-lang="fr" aria-label="OhMyTokens, accueil">
+        <img src="icon.png" alt="" width="34" height="34">
+        <span>OhMyTokens</span>
+      </a>
+      <a class="brand" href="./?lang=en" data-lang="en" aria-label="OhMyTokens home" hidden>
+        <img src="icon.png" alt="" width="34" height="34">
+        <span>OhMyTokens</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation">
+        <a href="./?lang=fr" data-lang="fr">Accueil</a>
+        <a href="./?lang=en" data-lang="en" hidden>Home</a>
+        <a href="#setup"><span data-lang="fr">Configuration</span><span data-lang="en" hidden>Setup</span></a>
+        <a href="./?lang=fr#plans" data-lang="fr">Tarifs</a>
+        <a href="./?lang=en#plans" data-lang="en" hidden>Pricing</a>
+      </nav>
+      <div class="language" id="language" role="group" aria-label="Langue" hidden>
+        <button type="button" lang="fr" aria-label="Français" aria-pressed="true" data-select-language="fr">FR</button>
+        <button type="button" lang="en" aria-label="English" aria-pressed="false" data-select-language="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="mcp-page" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">
+          <span data-lang="fr">Vos quotas IA <em>dans votre assistant</em></span>
+          <span data-lang="en" hidden>AI quotas <em>in your assistant</em></span>
+        </h1>
+        <p data-lang="fr">Connectez OhMyTokens à votre assistant avec le Model Context Protocol (MCP). Demandez vos quotas, vos tokens consommés ou votre coût API estimé sans quitter votre session.</p>
+        <p data-lang="en" hidden>Connect OhMyTokens to your assistant with the Model Context Protocol (MCP). Ask about quotas, token usage, or estimated API cost without leaving your session.</p>
+        <div class="hero-action">
+          <a class="button button-primary" href="#setup">
+            <span data-lang="fr">Configurer le MCP</span><span data-lang="en" hidden>Set up MCP</span>
+          </a>
+          <a href="./?lang=fr#trial" data-lang="fr">Essai Pro de 14 jours</a>
+          <a href="./?lang=en#trial" data-lang="en" hidden>14-day Pro trial</a>
+        </div>
+      </div>
+
+      <figure class="mcp-demo">
+        <figcaption class="terminal-top">
+          <span data-lang="fr">Exemple de conversation · Données fictives</span>
+          <span data-lang="en" hidden>Example conversation · Fictional data</span>
+        </figcaption>
+        <dl class="mcp-turns" data-lang="fr">
+          <dt>Vous</dt>
+          <dd>Quel quota me reste-t-il dans Claude Code pour les 5 heures, et combien de tokens ai-je utilisés ces 7 derniers jours&nbsp;?</dd>
+          <dt>Assistant</dt>
+          <dd><strong>58&nbsp;%</strong> de la fenêtre Claude Code de 5&nbsp;h sont encore disponibles. Elle se renouvelle à <strong>17&nbsp;h&nbsp;30</strong>. Sur 7 jours, vous avez utilisé <strong>1,2 million de tokens</strong> dans Claude Code, pour un coût équivalent API estimé à <strong>3,42&nbsp;$ US</strong>.</dd>
+        </dl>
+        <dl class="mcp-turns" data-lang="en" hidden>
+          <dt>You</dt>
+          <dd>How much of my 5-hour Claude Code quota is left, and how many tokens did I use over the last 7 days?</dd>
+          <dt>Assistant</dt>
+          <dd><strong>58%</strong> of your 5-hour Claude Code quota remains. It resets at <strong>5:30 PM</strong>. Over 7 days you used <strong>1.2 million tokens</strong> in Claude Code, at an estimated API-equivalent cost of <strong>US$3.42</strong>.</dd>
+        </dl>
+      </figure>
+    </section>
+
+    <section class="mcp-section wrap" id="examples" aria-labelledby="examples-title">
+      <div class="section-heading">
+        <h2 id="examples-title">
+          <span data-lang="fr">Ce que vous pouvez demander</span>
+          <span data-lang="en" hidden>What you can ask</span>
+        </h2>
+        <p data-lang="fr">Les trois outils ci-dessous, <strong>y compris la lecture des quotas</strong>, nécessitent un compte OhMyTokens connecté avec Pro payé ou un essai Pro actif de 14 jours. En accès gratuit, votre client peut se connecter, lister les outils et consulter les modèles de prompts.</p>
+        <p data-lang="en" hidden>All three tools below, <strong>including quota readings</strong>, require a signed-in OhMyTokens account with paid Pro or an active 14-day Pro trial. Free users can connect, list the tools, and view prompt templates.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature mcp-example">
+          <h3 data-lang="fr">Planifier la suite de votre session</h3>
+          <h3 data-lang="en" hidden>Plan the rest of your session</h3>
+          <p data-lang="fr"><code>get_quotas</code> donne les pourcentages restants et les dates de renouvellement par outil et compte actif. Une estimation de la saturation s’affiche quand l’application dispose de suffisamment d’historique récent.</p>
+          <p data-lang="en" hidden><code>get_quotas</code> shows remaining percentages and reset times by tool and active account. It can include a time-to-limit estimate when the app has enough recent history.</p>
+          <div class="mcp-copy">
+            <p data-copy-text data-lang="fr">Avec OhMyTokens, combien de quota me reste-t-il dans Codex pour les fenêtres de 5 h et de 7 jours, et quand se renouvellent-elles&nbsp;?</p>
+            <p data-copy-text data-lang="en" hidden>Use OhMyTokens to check how much of my 5-hour and 7-day Codex quotas is left and when they reset.</p>
+            <button type="button" class="mcp-copy-button" data-copy hidden><span data-lang="fr">Copier la question</span><span data-lang="en" hidden>Copy prompt</span></button>
+            <span class="mcp-copy-status" role="status"></span>
+          </div>
+        </article>
+        <article class="feature mcp-example">
+          <h3 data-lang="fr">Comparer votre usage</h3>
+          <h3 data-lang="en" hidden>Compare your usage</h3>
+          <p data-lang="fr"><code>get_usage_summary</code> résume les tokens, le taux de cache et le coût équivalent API par fournisseur et modèle. Ce montant estime ce que l’usage coûterait aux tarifs API.</p>
+          <p data-lang="en" hidden><code>get_usage_summary</code> summarizes tokens, cache rate, and API-equivalent cost by provider and model. This amount estimates what the usage would cost at API rates.</p>
+          <div class="mcp-copy">
+            <p data-copy-text data-lang="fr">Avec OhMyTokens, compare mon usage des 7 derniers jours par fournisseur. Indique les tokens, le taux de cache et le coût équivalent API estimé.</p>
+            <p data-copy-text data-lang="en" hidden>Use OhMyTokens to compare my last 7 days of usage by provider. Include tokens, cache rate, and estimated API-equivalent cost.</p>
+            <button type="button" class="mcp-copy-button" data-copy hidden><span data-lang="fr">Copier la question</span><span data-lang="en" hidden>Copy prompt</span></button>
+            <span class="mcp-copy-status" role="status"></span>
+          </div>
+        </article>
+        <article class="feature mcp-example">
+          <h3 data-lang="fr">Relire les quotas passés</h3>
+          <h3 data-lang="en" hidden>Review past quotas</h3>
+          <p data-lang="fr"><code>get_quota_history</code> retrouve les relevés récents. Demandez une période, un fournisseur ou un compte précis pour examiner l’évolution d’un quota.</p>
+          <p data-lang="en" hidden><code>get_quota_history</code> retrieves recent readings. Ask for a date range, provider, or account to see how a quota changed.</p>
+          <div class="mcp-copy">
+            <p data-copy-text data-lang="fr">Avec OhMyTokens, résume les relevés de quota de Claude Code des 7 derniers jours. Quand le quota restant est-il descendu sous 20&nbsp;%&nbsp;?</p>
+            <p data-copy-text data-lang="en" hidden>Use OhMyTokens to summarize my Claude Code quota readings over the last 7 days. When did the remaining quota fall below 20%?</p>
+            <button type="button" class="mcp-copy-button" data-copy hidden><span data-lang="fr">Copier la question</span><span data-lang="en" hidden>Copy prompt</span></button>
+            <span class="mcp-copy-status" role="status"></span>
+          </div>
+        </article>
+      </div>
+      <p class="mcp-note" data-lang="fr">Si votre client prend en charge les prompts MCP, vous pouvez aussi utiliser les modèles <code>quotas</code> et <code>usage</code>.</p>
+      <p class="mcp-note" data-lang="en" hidden>If your client supports MCP prompts, you can also use the <code>quotas</code> and <code>usage</code> templates.</p>
+    </section>
+
+    <section class="mcp-section wrap" id="setup" aria-labelledby="setup-title">
+      <div class="section-heading">
+        <h2 id="setup-title"><span data-lang="fr">Connecter votre client sur Windows</span><span data-lang="en" hidden>Connect your client on Windows</span></h2>
+        <p data-lang="fr">Installez <a href="https://apps.microsoft.com/detail/9nbqb4245jbl?hl=fr-FR&amp;gl=FR">OhMyTokens depuis le Microsoft Store</a>. Dans <strong>Réglages → Général → Compte &amp; abonnement</strong>, connectez-vous à votre compte Pro ou confirmez votre adresse e-mail et démarrez l’essai de 14 jours. Ouvrez ensuite <strong>Réglages → Intégrations</strong>.</p>
+        <p data-lang="en" hidden>Install <a href="https://apps.microsoft.com/detail/9nbqb4245jbl?hl=en-US&amp;gl=US">OhMyTokens from the Microsoft Store</a>. In <strong>Settings → General → Account &amp; plan</strong>, sign in to your Pro account or confirm your email and start the 14-day trial. Then open <strong>Settings → Integrations</strong>.</p>
+      </div>
+      <p class="mcp-note" data-lang="fr">Utilisez les boutons ci-dessous dans l’application avec votre client installé sous Windows. Pour la version Store, ils enregistrent un chemin qui reste valable après les mises à jour.</p>
+      <p class="mcp-note" data-lang="en" hidden>Use the buttons below in the app with your client installed on Windows. In the Store version, they register a path that stays valid across updates.</p>
+      <div class="plan-grid mcp-client-grid">
+        <article class="feature">
+          <h3>Codex</h3>
+          <p data-lang="fr">Cliquez sur <strong>Configurer le skill et le MCP</strong>. Rouvrez Codex et essayez <code>$ohmytokens</code> suivi de votre question.</p>
+          <p data-lang="en" hidden>Click <strong>Set up skill and MCP</strong>. Reopen Codex and try <code>$ohmytokens</code> followed by your question.</p>
+        </article>
+        <article class="feature">
+          <h3>Claude Code</h3>
+          <p data-lang="fr">Cliquez sur <strong>Configurer le skill et le MCP</strong>. Rouvrez Claude Code et essayez <code>/ohmytokens</code> suivi de votre question.</p>
+          <p data-lang="en" hidden>Click <strong>Set up skill and MCP</strong>. Reopen Claude Code and try <code>/ohmytokens</code> followed by your question.</p>
+        </article>
+        <article class="feature">
+          <h3>Antigravity</h3>
+          <p data-lang="fr">Cliquez sur <strong>Connecter le MCP</strong>, puis rouvrez Antigravity. Pour ajouter le skill facultatif, enregistrez <code>SKILL.md</code> sous <code>skills/ohmytokens/</code> dans le plugin <code>ohmytokens</code>.</p>
+          <p data-lang="en" hidden>Click <strong>Connect MCP</strong>, then reopen Antigravity. To add the optional skill, save <code>SKILL.md</code> under <code>skills/ohmytokens/</code> in the <code>ohmytokens</code> plugin.</p>
+        </article>
+        <article class="feature">
+          <h3>Grok Build</h3>
+          <p data-lang="fr">Cliquez sur <strong>Connecter le MCP</strong>. Rouvrez Grok Build et demandez-lui vos quotas avec OhMyTokens.</p>
+          <p data-lang="en" hidden>Click <strong>Connect MCP</strong>. Reopen Grok Build and ask it to check your quotas with OhMyTokens.</p>
+        </article>
+      </div>
+      <p class="mcp-note" data-lang="fr"><strong>Vérifier les intégrations</strong> compare la commande enregistrée à celle d’OhMyTokens. Pour confirmer l’accès aux données, demandez à votre client d’appeler <code>get_quotas</code>.</p>
+      <p class="mcp-note" data-lang="en" hidden><strong>Check integrations</strong> compares the registered command with the OhMyTokens command. To check data access, ask your client to call <code>get_quotas</code>.</p>
+
+      <div class="mcp-manual" id="manual">
+        <h3 data-lang="fr">Configuration manuelle en stdio</h3>
+        <h3 data-lang="en" hidden>Manual stdio setup</h3>
+        <p data-lang="fr">Choisissez <code>stdio</code>, indiquez le chemin complet de <code>OhMyTokens.exe</code> comme commande et ajoutez l’argument <code>--mcp</code>. Si la carte <strong>Autres clients MCP</strong> est disponible dans <strong>Intégrations</strong>, copiez directement le chemin ou le JSON adapté à votre PC.</p>
+        <p data-lang="en" hidden>Choose <code>stdio</code>, enter the full path to <code>OhMyTokens.exe</code> as the command and add <code>--mcp</code> as the argument. If you see <strong>Other MCP clients</strong> under <strong>Integrations</strong>, copy the path or ready-to-use JSON for your PC there.</p>
+        <p data-lang="fr">Sans cette carte, pour la version Store, ouvrez le dossier ci-dessous avec <kbd>Windows + R</kbd>. Copiez le chemin complet de <code>OhMyTokens.exe</code> dans ce dossier. Pour une installation classique, utilisez le fichier que vous lancez habituellement.</p>
+        <p data-lang="en" hidden>Without this card, for the Store version, press <kbd>Windows + R</kbd> and open the folder below. Copy the full path to <code>OhMyTokens.exe</code> in that folder. For a standalone installation, use the executable you normally launch.</p>
+        <p><code>%LOCALAPPDATA%\Microsoft\WindowsApps\MassisKuradjian.OhMyTokens_2t2fhr21ygcej</code></p>
+        <p data-lang="fr">Si votre client utilise ce format JSON, remplacez le chemin d’exemple et doublez chaque barre oblique inverse. Si <code>mcpServers</code> existe déjà, ajoutez uniquement l’entrée <code>ohmytokens</code> en conservant les autres serveurs. Rouvrez le client.</p>
+        <p data-lang="en" hidden>If your client uses this JSON format, replace the example path and double each backslash. If <code>mcpServers</code> already exists, add only the <code>ohmytokens</code> entry and keep the other servers. Reopen your client.</p>
+        <div class="mcp-copy mcp-config">
+          <pre tabindex="0"><code data-copy-text>{
+  "mcpServers": {
+    "ohmytokens": {
+      "command": "C:\\Applications\\OhMyTokens\\OhMyTokens.exe",
+      "args": ["--mcp"]
+    }
+  }
+}</code></pre>
+          <button type="button" class="mcp-copy-button" data-copy hidden><span data-lang="fr">Copier le JSON</span><span data-lang="en" hidden>Copy JSON</span></button>
+          <span class="mcp-copy-status" role="status"></span>
+        </div>
+        <p class="mcp-note" data-lang="fr">Avec le Microsoft Store et un des quatre clients pris en charge ci-dessus, privilégiez les boutons dans <strong>Intégrations</strong>. Pour la configuration manuelle d’un client, utilisez le format de configuration qu’il accepte.</p>
+        <p class="mcp-note" data-lang="en" hidden>With the Microsoft Store version and one of the four clients above, use the buttons under <strong>Integrations</strong>. When configuring a client manually, use the configuration format it supports.</p>
+      </div>
+    </section>
+
+    <section class="mcp-section wrap" id="privacy" aria-labelledby="privacy-title">
+      <div class="section-heading">
+        <h2 id="privacy-title"><span data-lang="fr">Données et confidentialité</span><span data-lang="en" hidden>Data and privacy</span></h2>
+      </div>
+      <div class="mcp-prose" data-lang="fr">
+        <p>Le serveur tourne sur votre PC Windows et donne un accès en lecture seule aux quotas, à l’historique et aux résumés d’usage. Votre client IA reçoit les données qu’il demande. Vérifiez ses paramètres pour savoir comment il les transmet ou les conserve.</p>
+        <p>Un nouveau relevé peut contacter le fournisseur concerné. Si OhMyTokens n’a pas été ouvert depuis plus de sept jours, le serveur vérifie en ligne les droits du compte. Consultez la <a href="privacy.html?lang=fr">politique de confidentialité</a> pour en savoir plus.</p>
+      </div>
+      <div class="mcp-prose" data-lang="en" hidden>
+        <p>The server runs on your Windows PC and provides read-only access to quotas, quota history, and usage summaries. Your AI client receives the data it requests. Check its settings to see how it sends or stores that data.</p>
+        <p>A new quota reading may contact the relevant provider. If OhMyTokens has been closed for more than seven days, the server verifies account access online. See the <a href="privacy.html?lang=en">privacy policy</a> for details.</p>
+      </div>
+    </section>
+
+    <section class="mcp-section wrap" id="troubleshooting" aria-labelledby="troubleshooting-title">
+      <div class="section-heading">
+        <h2 id="troubleshooting-title"><span data-lang="fr">Dépannage</span><span data-lang="en" hidden>Troubleshooting</span></h2>
+      </div>
+      <div class="mcp-prose" data-lang="fr">
+        <h3>Le serveur ne répond pas</h3>
+        <p>Dans <strong>Réglages → Intégrations</strong>, cliquez sur <strong>Tester le serveur MCP local</strong>. Le test vérifie la connexion et les trois outils sans lire vos données d’usage. Si le test passe, cliquez sur <strong>Vérifier les intégrations</strong> et rouvrez le client.</p>
+        <h3>Les outils apparaissent, mais l’accès est refusé</h3>
+        <p>Vérifiez que vous êtes connecté au bon compte OhMyTokens et que votre abonnement Pro ou votre essai de 14 jours est actif. En cas de doute, utilisez <a href="support.html?lang=fr">l’aide sur l’accès Pro</a>.</p>
+        <h3>Le chemin a changé ou un projet Claude Code a son propre réglage</h3>
+        <p>Après un déplacement ou un passage à la version Store, utilisez <strong>Réparer</strong> si ce bouton est proposé. Pour une commande personnalisée, copiez le chemin de l’application et corrigez l’entrée <code>ohmytokens</code> en gardant <code>--mcp</code>. Dans Claude Code, <code>claude mcp get ohmytokens</code> aide à vérifier l’entrée active. L’entrée d’un projet peut avoir priorité et <strong>Retirer ces entrées</strong> peut être proposé pour les chemins disparus. Rouvrez votre client après le changement.</p>
+        <h3>Un quota semble ancien</h3>
+        <p>Vérifiez <code>observedAt</code>, l’heure du relevé. <code>get_quotas</code> peut lire le cache lorsque l’application est ouverte. <code>refresh: true</code> demande un relevé direct si le fournisseur le permet. Pour Claude, utilisez <strong>Relever le quota avec /usage</strong> dans le panneau.</p>
+      </div>
+      <div class="mcp-prose" data-lang="en" hidden>
+        <h3>The server does not respond</h3>
+        <p>Under <strong>Settings → Integrations</strong>, click <strong>Test the local MCP server</strong>. This checks the connection and the three tools without reading your usage data. If it passes, click <strong>Check integrations</strong> and reopen the client.</p>
+        <h3>The tools appear, but access is denied</h3>
+        <p>Check that you’re signed in to the right OhMyTokens account and that your Pro subscription or 14-day trial is active. For help, see <a href="support.html?lang=en">how to restore Pro access</a>.</p>
+        <h3>The path changed or a Claude Code project has its own setting</h3>
+        <p>After moving the app or switching to the Store version, use <strong>Repair</strong> if offered. For a custom command, copy the app path and update the <code>ohmytokens</code> entry while keeping <code>--mcp</code>. In Claude Code, <code>claude mcp get ohmytokens</code> helps check the active entry. A project entry can take priority and <strong>Remove these entries</strong> may be offered for missing paths. Reopen the client after the change.</p>
+        <h3>A quota reading looks out of date</h3>
+        <p>Check <code>observedAt</code> for the time of the reading. <code>get_quotas</code> can read the cache while the app is open. <code>refresh: true</code> requests a direct reading when the provider supports it. For Claude, use <strong>Read quota with /usage</strong> in the panel.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./?lang=fr" data-lang="fr"><img src="icon.png" alt="" width="30" height="30">OhMyTokens</a>
+      <a class="brand" href="./?lang=en" data-lang="en" hidden><img src="icon.png" alt="" width="30" height="30">OhMyTokens</a>
+      <div class="footer-links">
+        <a href="privacy.html?lang=fr" data-lang="fr">Confidentialité</a>
+        <a href="privacy.html?lang=en" data-lang="en" hidden>Privacy</a>
+        <a href="support.html?lang=fr" data-lang="fr">Assistance</a>
+        <a href="support.html?lang=en" data-lang="en" hidden>Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
