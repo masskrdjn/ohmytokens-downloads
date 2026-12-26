@@ -1,0 +1,23 @@
+/* Sticky at the end of <main>: it stops above the footer instead of covering its links. */
+.to-top {
+  position: sticky;
+  z-index: 3;
+  bottom: 20px;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: -60px calc(50% - 50vw + 20px) 12px auto;
+  border: 1px solid #6d54a0;
+  border-radius: 50%;
+  background: #36294d;
+  color: #eee3ff;
+  box-shadow: 0 8px 24px #06040c99;
+}
+.to-top[hidden] { display: none; }
+.to-top:hover { background: #4a3869; }
+.to-top svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
